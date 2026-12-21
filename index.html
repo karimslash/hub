@@ -584,9 +584,8 @@ const PROVIDERS = {
     short: "Gemini",
     keyUrl: "https://aistudio.google.com/apikey",
     models: [
-      { id: "gemini-helium",    name: "Gemini Helium",     note: "سريع واقتصادي" },
-      { id: "gemini-4-neon",    name: "Gemini 4 Neon",     note: "متوازن" },
-      { id: "gemini-4-carbon",  name: "Gemini 4 Carbon",   note: "الأقوى في الاستدلال" }
+      { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", note: "سريع" },
+      { id: "gemini-3.8-flash",  name: "Gemini 3.8 Flash",  note: "أقوى وأبطأ" }
     ]
   },
   groq: {
@@ -1163,7 +1162,7 @@ function missingKeyError(providerId, modelName) {
   return {
     kind: "nokey",
     title: "مفيش مفتاح",
-    body: "ضيف مفتاح " + PROVIDERS[providerId].name + " من الإعدادات عشان تستخدم " + modelName + ".",
+    body: "ضيف مفتاح " + PROVIDERS[providerId].name + " من الإعدادات الأول، وبعدها تقدر تستخدم الموديل ده (" + modelName + ").",
     detail: ""
   };
 }
